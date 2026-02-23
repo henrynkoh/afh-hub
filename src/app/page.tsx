@@ -412,11 +412,9 @@ export default function Home() {
 
           <section id="contact" className="modern-section">
             <h2 className="modern-title">Contact</h2>
-            <p className="modern-copy">
-              Petru Mihaluta - REALTOR | AFH Real Estate Specialist | Certified AFH Administrator
-            </p>
-            <p className="mt-2 text-sm text-slate-700">Windermere Real Estate / South Sound, Inc.</p>
-            <p className="text-sm text-slate-700">(425) 505-0595 | petru@windermere.com</p>
+            <p className="modern-copy">Henry Oh - Buyer&apos;s Agent</p>
+            <p className="mt-2 text-sm text-slate-700">Pellego Inc.,</p>
+            <p className="text-sm text-slate-700">415-767-8875 | henrynkoh@gmail.com</p>
             <p className="mt-4 text-xs leading-6 text-slate-600">
               Professional Disclosure: Real estate brokerage services only, under RCW 18.86. Licensing, zoning, CHOW,
               and regulatory outcomes are authority-determined and not guaranteed. Listings courtesy of NWMLS and
