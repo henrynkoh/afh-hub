@@ -413,6 +413,7 @@ export default function Home() {
           <section id="contact" className="modern-section">
             <h2 className="modern-title">Contact</h2>
             <p className="modern-copy">Henry Oh - Buyer&apos;s Agent</p>
+            <p className="mt-1 text-sm text-slate-700">REALTOR | AFH Real Estate Specialist | Certified AFH Administrator</p>
             <p className="mt-2 text-sm text-slate-700">Pellego Inc.,</p>
             <p className="text-sm text-slate-700">415-767-8875 | henrynkoh@gmail.com</p>
             <p className="mt-4 text-xs leading-6 text-slate-600">
