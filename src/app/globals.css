@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f8fafc;
+  --foreground: #0f172a;
 }
 
 @theme inline {
@@ -12,15 +12,43 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.section-shell {
+  @apply mx-auto w-full max-w-6xl px-6 py-12;
+}
+
+.section-title {
+  @apply text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl;
+}
+
+.section-copy {
+  @apply mt-4 max-w-4xl text-base leading-7 text-slate-700;
+}
+
+.modern-hero {
+  @apply rounded-3xl border border-white/50 bg-white/70 p-7 shadow-xl backdrop-blur-xl sm:p-10;
+}
+
+.modern-section {
+  @apply rounded-3xl border border-white/50 bg-white/65 p-6 shadow-lg backdrop-blur-xl sm:p-8;
+}
+
+.modern-title {
+  @apply text-2xl font-black tracking-tight text-slate-900 sm:text-3xl;
+}
+
+.modern-copy {
+  @apply text-base leading-7 text-slate-700;
+}
+
+.modern-input {
+  @apply w-full rounded-xl border border-violet-200 bg-white px-3 py-2.5 text-sm text-slate-800 outline-none transition focus:border-violet-500 focus:ring-2 focus:ring-violet-200;
 }
